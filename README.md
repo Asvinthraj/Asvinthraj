@@ -15,24 +15,15 @@ I design and build high-performance web applications with a strong focus on comp
 
 ---
 
-🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-Frontend
-⚛️ React.js, Next.js
-🎨 HTML5, CSS3, Bootstrap
-🧠 State Management (React Context API | Learning: Redux)
-
-Animation & UI
-✨ GSAP (GreenSock), SVG Animation
-📐 Figma (UI/UX), Responsive Design Systems
-
-Backend & CMS
-🟢 PHP, MySQL
-🛒 WordPress Theme & Plugin Dev, WooCommerce
-
-Version Control & Tools
-📦 Git, GitHub
-⚙️ Cross-browser QA, Performance Tuning (PageSpeed Insights, technical SEO)
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | React.js, Next.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap |
+| **Animation & UI** | GSAP (GreenSock), SVG Animation, Figma (UI/UX), Responsive Design |
+| **State & API** | React Context API, Axios, Fetch, REST APIs *(Learning: Redux, GraphQL)* |
+| **Backend & CMS** | PHP, MySQL, WordPress Theme & Plugin Dev, WooCommerce |
+| **Tools & QA** | Git, GitHub, Cross-browser QA, PageSpeed Insights, Technical SEO |
 
 ---
 
